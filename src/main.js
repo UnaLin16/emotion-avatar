@@ -129,7 +129,7 @@ sendBtn.addEventListener('click', async function() {
     setEmotion(emotion)
     status.textContent = `偵測到情緒：${emotion}`
   } else {
-    status.textContent = '分析失敗，請確認後端是否啟動'
+    status.textContent = '暫時無法分析，請稍後再試，或直接點下方按鈕切換表情'
   }
 
   sendBtn.disabled = false
